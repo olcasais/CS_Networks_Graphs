@@ -25,12 +25,12 @@
 Choose one of the following options (or both :P):
 
     - [X] We want to use an LLM to generate posts based on the original keywords and compare them with the previous set.
-        - [ ] Spain (las tildes hacen que algunas palabras puedan no encontrarse en el texto)
+        - [ ] Spain (accents may cause some keywords not to be found in the text)
 
     - [x] We want to compare results between diferent countries/languages.
 
 - [ ] Write some conclusions.
 
 
-- [X] hacer el grafo circular, para que se lea mejor (como el otro grupo)
+- [X] Draw the graph with a circular layout so it is easier to read
 - [X] Add weights to the graph (co-occurrence)

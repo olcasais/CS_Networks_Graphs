@@ -3,3 +3,6 @@
 __pycache__
 lib/
 /jupyter/synthetic_data/model
+
+# Raw Bluesky downloads (third-party content, not redistributed)
+jupyter/downloaded_data/*_bluesky_posts.csv
